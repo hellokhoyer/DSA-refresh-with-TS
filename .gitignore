@@ -1,0 +1,48 @@
+# Dependency directories
+node_modules/
+
+# Bun
+bun.lockb
+
+# Build / output artifacts
+out/
+dist/
+build/
+*.tgz
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Logs and debug reports
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Caches and temporary files
+.cache/
+.eslintcache
+*.tsbuildinfo
+
+# IDE / editor metadata
+.idea/
+.DS_Store
+
+# Test artifacts
+junit.xml
+
+# Misc temporary
+*.tmp
+*.temp
+agents.md
+AGENTS.md
