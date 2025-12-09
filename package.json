@@ -1,0 +1,17 @@
+{
+  "name": "dsa-refresh-with-ts",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "practice": "bun src/main.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "bun-types": "^1.2.22"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
